@@ -7,6 +7,7 @@ GitHub Releases are the source of truth for changes, downloads, compatibility no
 
 ## Releases
 
+- [Autoloom 0.1.6 macOS 实验版 Beta 1（未经真机验收） / macOS Experimental Beta 1 (not accepted on a real Mac)](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.6-macos-beta.1) — 2026-12-17 — Pre-release
 - [Autoloom 0.1.6](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.6) — 2026-12-17 — Stable
 - [Autoloom 0.1.5 macOS 实验版 Beta 1（未经真机验收） / macOS Experimental Beta 1 (not accepted on a real Mac)](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.5-macos-beta.1) — 2026-12-09 — Pre-release
 - [Autoloom 0.1.5](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.5) — 2026-12-09 — Stable
