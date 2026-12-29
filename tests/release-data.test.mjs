@@ -20,6 +20,17 @@ test('skips drafts and selects the newest published release', () => {
   assert.equal(selectRelease(releases).version, '0.1.0-alpha.10')
 })
 
+test('skips a later macOS preview but not a later Windows release without its installer', () => {
+  const later = tag => {
+    const releases = clone(fixture)
+    releases.unshift({ ...clone(releases[0]), tag_name: tag, prerelease: true, published_at: '2030-01-01T00:00:00Z',
+      assets: [{ name: 'SHA256SUMS' }] })
+    return releases
+  }
+  assert.equal(selectRelease(later('v0.1.0-macos-beta.1')).version, '0.1.0-alpha.10')
+  assert.throws(() => selectRelease(later('v0.1.1')), /exactly one Windows x64 installer, found 0/)
+})
+
 test('rejects an absent or ambiguous installer', () => {
   const missing = clone(fixture)
   missing[0].assets = missing[0].assets.filter(asset => !asset.name.endsWith('.exe'))

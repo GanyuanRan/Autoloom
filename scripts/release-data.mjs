@@ -2,6 +2,8 @@ import { readFile } from 'node:fs/promises'
 
 const repository = 'GanyuanRan/Autoloom'
 const installerPattern = /^Autoloom-(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)\-win-x64\.exe$/
+/** Experimental macOS builds are published separately, after the Windows Release, and carry no Windows installer. */
+const macosPreviewTag = /^v\d+\.\d+\.\d+-macos-beta\.\d+$/
 
 function requireHttps(value, field) {
   if (typeof value !== 'string' || !value.startsWith('https://')) {
@@ -10,11 +12,12 @@ function requireHttps(value, field) {
   return value
 }
 
-/** Select and validate the newest published Autoloom release, including prereleases. */
+/** Select and validate the newest published Windows release, including Windows prereleases. */
 export function selectRelease(releases) {
   if (!Array.isArray(releases)) throw new Error('GitHub Releases response must be an array.')
   const published = releases
     .filter(release => release !== null && typeof release === 'object' && !release.draft && release.published_at)
+    .filter(release => !macosPreviewTag.test(String(release.tag_name)))
     .sort((left, right) => String(right.published_at).localeCompare(String(left.published_at)))
   const release = published[0]
   if (release === undefined) throw new Error('No published Autoloom Release is available.')
