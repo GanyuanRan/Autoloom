@@ -31,7 +31,7 @@ Finally, check that **Default model** at the top of the page is set. You cannot 
 
 ## Step 2: Choose a project
 
-Back on the home page, click **Choose workspace** above the message box and select your project folder. A workspace is simply the folder Autoloom works in.
+Back on the home page, click **Choose workspace** above the message box, choose **Local folder…**, and select your project folder. A workspace is simply the folder Autoloom works in.
 
 The message box becomes available and the project appears on the left:
 
