@@ -27,7 +27,7 @@ Two checks are enough:
 
 Take extra care when a command deletes or overwrites files, or touches a folder you do not recognize.
 
-> `escalate sandbox to danger-full-access` in the dialog means that this one operation runs without the file limits. It does not switch the whole Session to Full access.
+> "This one operation needs Full access permission" in the dialog means that this one operation runs without the file limits. It does not switch the whole Session to Full access.
 
 ## A question: which one do you want?
 

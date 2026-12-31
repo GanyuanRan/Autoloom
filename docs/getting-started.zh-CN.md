@@ -28,7 +28,7 @@ API Key、订阅账户和自定义接口的配置方法见[模型提供方](mode
 
 选择**添加工作区**并指定本地项目目录。建议先使用结果容易核对的小任务，例如带有明确复现方式和测试命令的缺陷修复。
 
-Autoloom 默认使用 **Workspace Write**（工作区写入）权限：可以修改所选项目内的文件，保护由 Autoloom 管理的 `.autoloom` 记录，并在操作需要更大范围时询问。批准前请核对路径、命令和申请理由。详见[权限与沙箱](permissions-and-sandbox.zh-CN.md)。
+Autoloom 默认使用**工作区写入**权限：可以修改所选项目内的文件，保护由 Autoloom 管理的 `.autoloom` 记录，并在操作需要更大范围时询问。批准前请核对路径、命令和申请理由。详见[权限与沙箱](permissions-and-sandbox.zh-CN.md)。
 
 ## 4. 检查结果
 

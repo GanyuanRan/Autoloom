@@ -10,6 +10,8 @@ Before you start, you need:
 - An API key for a model, or an account with a supported model subscription. The client is free; the provider charges for model usage.
 - A project that is **backed up or under Git**.
 
+**Get started in three steps** below the message box on the home page shows where you are. It matches the first three steps here. Choose **Skip** if you do not need it. To find the tutorials again later, choose **Help** next to **Settings** at the bottom left.
+
 ## Step 1: Connect a model
 
 This window appears the first time you open Autoloom. If you have a DeepSeek API key, paste it, choose **Save and continue**, pick a default model, and choose **Save and start**.
@@ -39,11 +41,13 @@ The message box becomes available and the project appears on the left:
 
 ## Step 3: Let it get to know the project
 
-Make the first task read-only. Paste this into the message box and press Enter:
+Make the first task read-only. Click the **Tour this project** example below the message box. It fills in the text below; check it and press Enter to send. You can also paste it yourself:
 
 ```text
 Give me a tour of this project: what it does, the main files, and how to run it. Read only, no changes.
 ```
+
+![The message box after clicking an example](../website/public/media/tutorials/en/example-filled.png)
 
 It reads files first, then explains. Each `Read` row shows a file it opened. Click a row to expand it:
 
@@ -77,7 +81,7 @@ Do not rely on the explanation alone. Take a minute to confirm three things:
 
 ![An expanded Edit row](../website/public/media/tutorials/en/edit-detail.png)
 
-If the project uses Git, you can also choose **Expand right sidebar** at the top right and open the **Changes** tab to see every change together. The list does not update by itself: if it is empty, move the pointer over the panel and click the refresh button that appears at its top right. It stays empty when the changes were already committed automatically.
+If the project uses Git, you can also choose **Expand right sidebar** at the top right and open the **Changes** tab to see every change together. The list updates when a task ends, when you open the tab again, and when you switch back to the Autoloom window. It is empty when the changes were already committed automatically.
 
 ## If you are not happy with it
 
