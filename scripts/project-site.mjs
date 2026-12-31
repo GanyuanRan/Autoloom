@@ -47,7 +47,10 @@ export async function rewriteLinks(markdown, page, pages, root) {
     if (replacement === undefined) {
       if (!(await exists(resolve(root, target)))) throw new Error(`Missing link target ${rawTarget} in ${page.source}.`)
       const image = label.startsWith('![')
-      replacement = image
+      // Media the site already serves stays on its own origin.
+      replacement = image && target.startsWith('website/public/')
+        ? `/${target.slice('website/public/'.length)}`
+        : image
         ? `https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/${target}`
         : `${repositoryUrl}/blob/main/${target}`
     }

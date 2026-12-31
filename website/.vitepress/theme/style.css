@@ -1964,3 +1964,9 @@ body {
     display: none;
   }
 }
+
+/* Copyable prompts are prose: wrap them instead of scrolling sideways. */
+.vp-doc div[class*='language-text'] code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

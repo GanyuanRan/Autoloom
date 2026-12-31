@@ -7,11 +7,13 @@ const origin = 'https://autoloom.codes'
 const release = JSON.parse(readFileSync(resolve(import.meta.dirname, '../.generated/release.json'), 'utf8'))
 
 const zhSidebar = [
-  { text: '开始', items: [{ text: '文档首页', link: '/docs/' }, { text: '开始使用', link: '/docs/getting-started' }, { text: '模型服务', link: '/docs/model-providers' }] },
+  { text: '新手教程', items: [{ text: '10 分钟完成第一个任务', link: '/docs/first-task' }, { text: '怎么提需求', link: '/docs/writing-requests' }, { text: '看懂审批和治理', link: '/docs/approvals-and-governance' }] },
+  { text: '开始', items: [{ text: '文档首页', link: '/docs/' }, { text: '开始使用', link: '/docs/getting-started' }, { text: '模型提供方', link: '/docs/model-providers' }] },
   { text: '项目与安全', items: [{ text: '权限与沙箱', link: '/docs/permissions-and-sandbox' }, { text: '本地与 SSH 项目', link: '/docs/local-and-ssh-projects' }, { text: '会话、备份与恢复', link: '/docs/sessions-backup-and-recovery' }] },
   { text: '维护', items: [{ text: '更新与回退', link: '/docs/updates-and-rollback' }, { text: '故障排查', link: '/docs/troubleshooting' }] },
 ]
 const enSidebar = [
+  { text: 'Tutorials', items: [{ text: 'Your first task in 10 minutes', link: '/en/docs/first-task' }, { text: 'How to ask', link: '/en/docs/writing-requests' }, { text: 'Approvals and governance explained', link: '/en/docs/approvals-and-governance' }] },
   { text: 'Start', items: [{ text: 'Documentation', link: '/en/docs/' }, { text: 'Getting started', link: '/en/docs/getting-started' }, { text: 'Model providers', link: '/en/docs/model-providers' }] },
   { text: 'Projects and safety', items: [{ text: 'Permissions and sandbox', link: '/en/docs/permissions-and-sandbox' }, { text: 'Local and SSH projects', link: '/en/docs/local-and-ssh-projects' }, { text: 'Sessions, backup, and recovery', link: '/en/docs/sessions-backup-and-recovery' }] },
   { text: 'Maintenance', items: [{ text: 'Updates and rollback', link: '/en/docs/updates-and-rollback' }, { text: 'Troubleshooting', link: '/en/docs/troubleshooting' }] },

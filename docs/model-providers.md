@@ -6,19 +6,19 @@ Autoloom does not include model usage. You choose a provider, and that provider 
 
 ## Add a provider
 
-Open **Settings → Models**.
+Open **Settings → AI services**.
 
 - Use a built-in catalog provider when your provider is listed. Enter the credential that provider requires and save.
-- Use **Accounts** for a provider that exposes a supported sign-in or subscription flow. Opaque grants are stored in Windows Credential Manager.
-- Use **Add a custom provider** for a company gateway, self-hosted service, or unlisted OpenAI-compatible endpoint. Supply a stable lowercase provider ID, base URL, protocol, credential, and at least one model.
+- Use **Model subscriptions** on the same page for a provider with a supported sign-in or subscription. Opaque grants are stored in Windows Credential Manager.
+- Use **Add provider → Add a custom provider** for a company gateway, self-hosted service, or unlisted OpenAI-compatible endpoint. Supply a stable lowercase Provider ID, Base URL, API protocol, API key, and at least one model.
 
 A custom provider ID becomes part of saved model selections and credential references. Add a new provider instead of renaming an existing ID.
 
-API keys saved in the Models page are write-only in the UI: the Renderer receives a redacted descriptor, not the literal value. They are stored in the managed credentials file under the Autoloom data directory. See [Data and privacy](../DATA_AND_PRIVACY.md).
+API keys saved on the AI services page are write-only in the UI: the Renderer receives a redacted descriptor, not the literal value. They are stored in the managed credentials file under the Autoloom data directory. See [Data and privacy](../DATA_AND_PRIVACY.md).
 
 ## Select a model
 
-Choose a default model after saving the provider. A Session can select another model explicitly; **Follow global** returns it to the current global default. A changed global default applies to the next request of Sessions that follow it and does not change a request already in progress.
+Choose a default model after saving the provider. A Session can select another model explicitly; **Use current default model** in the model menu returns it to the current global default. A changed global default applies to the next request of Sessions that follow it and does not change a request already in progress.
 
 If a saved Session points to a provider that has been removed, select another model before sending a new message.
 

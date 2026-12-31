@@ -14,7 +14,7 @@ SSH 项目的 `.autoloom` 目录及 Session 日志位于远端 Linux 主机，�
 
 ## 导出一个 Session
 
-使用 Session 标题栏中的导出操作。Autoloom 会打开 Windows **另存为**对话框，并写出一个 ZIP，其中包含：
+点击会话右上角的 **Session 日志**。Autoloom 会打开 Windows **另存为**对话框，并写出一个 ZIP，其中包含：
 
 - 所选 Session 解码后的日志；
 - 它的子 Session；
@@ -31,7 +31,7 @@ SSH 项目的 `.autoloom` 目录及 Session 日志位于远端 Linux 主机，�
 3. 如需保留本机图片附件，复制 `%USERPROFILE%\.dsh\attachments`。
 4. SSH 项目对应的远端项目目录和远端 `~/.dsh/attachments` 存储。
 
-凭据备份应加密并限制访问。Windows 凭据管理器中的不透明授权记录不属于上述文件副本；切换 Windows 账户或电脑后，通常需要重新登录供应商。
+凭据备份应加密并限制访问。Windows 凭据管理器中的不透明授权记录不属于上述文件副本；切换 Windows 账户或电脑后，通常需要重新登录提供方。
 
 版本控制提交可以保护源文件，但通常不包含隐藏的 Autoloom 任务记录。完整恢复方案需要同时覆盖两者。
 

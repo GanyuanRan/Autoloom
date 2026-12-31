@@ -38,7 +38,7 @@ Host build-box
 ssh build-box
 ```
 
-在**设置 → 模型**中选择本机默认模型，然后使用**添加工作区 → 连接 SSH 服务器**。Autoloom 会列出用户配置及可读 `Include` 文件中的明确 `Host` 项；具体地址与认证设置由系统 OpenSSH 解析，别名出现在列表中并不代表网络已经连通。
+在**设置 → AI 服务**中选择本机默认模型，然后使用**添加工作区 → 连接 SSH 服务器**。Autoloom 会列出用户配置及可读 `Include` 文件中的明确 `Host` 项；具体地址与认证设置由系统 OpenSSH 解析，别名出现在列表中并不代表网络已经连通。
 
 ## 执行与数据分别位于哪里
 
@@ -47,7 +47,7 @@ ssh build-box
 | 项目文件与 Shell | Windows 电脑 | 远端 Linux 主机 |
 | Session、Work 和项目 `.autoloom` | Windows 项目目录 | 远端项目目录 |
 | 图片附件字节 | 默认位于 Windows `%USERPROFILE%\.dsh\attachments` | 默认位于远端 `~/.dsh/attachments` |
-| 模型供应商、凭据与设置 | Windows 电脑 | Windows 电脑 |
+| 模型提供方、凭据与设置 | Windows 电脑 | Windows 电脑 |
 | 模型请求派发 | Windows 电脑 | Windows 电脑，通过经过认证的本机回环桥接 |
 
 凭据值不会复制到远端。连接中断时，项目操作会直接失败，不会改为访问同名的本地目录。断开连接后，远端项目文件和 Session 日志仍保留在远端主机。
@@ -56,9 +56,9 @@ ssh build-box
 
 移除已保存的 SSH 项目或书签不会删除远端目录。备份远端项目时，请把远端 `.autoloom` 目录与其他项目文件一起保留；需要保留图片时，也要保存远端附件目录。详见 [Session、备份与恢复](sessions-backup-and-recovery.zh-CN.md)。
 
-## 停靠式终端
+## 右侧栏终端
 
-打开右侧栏即可为当前项目新建或重新连接交互终端。本地项目会在 Windows 电脑上打开 Windows Shell；SSH 项目会在所选远端 Linux 主机上打开 Shell，并可同时保留多个终端标签。
+点击右上角的**展开右侧栏**，再选择终端标签，即可为当前项目新建或重新连接交互终端。本地项目会在 Windows 电脑上打开 Windows Shell；SSH 项目会在所选远端 Linux 主机上打开 Shell，并可同时保留多个终端标签。
 
 收起侧边栏、切换到其他侧边栏标签或刷新界面，只会断开当前视图，不会结束终端进程。关闭某个终端标签会结束对应进程；关闭项目 Host 或 Session 会结束其拥有的全部终端。
 

@@ -14,7 +14,7 @@ For an SSH project, the project `.autoloom` directory and its Session logs are o
 
 ## Export one Session
 
-Use the export action in the Session header. Autoloom opens a Windows **Save As** dialog and writes a ZIP containing:
+Choose **Session log** at the top right of the Session. Autoloom opens a Windows **Save As** dialog and writes a ZIP containing:
 
 - the selected Session's decoded log;
 - descendant sub-Sessions;

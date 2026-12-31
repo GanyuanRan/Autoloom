@@ -38,7 +38,7 @@ Verify the host key and connection in a terminal first:
 ssh build-box
 ```
 
-Select a local default model in **Settings → Models**, then choose **Add workspace → Connect to SSH server**. Autoloom lists literal `Host` entries from your user configuration and readable `Include` files. System OpenSSH resolves the selected alias and its authentication settings; listing an alias does not test whether it is reachable.
+Select a local default model in **Settings → AI services**, then choose **Add workspace → Connect to SSH server**. Autoloom lists literal `Host` entries from your user configuration and readable `Include` files. System OpenSSH resolves the selected alias and its authentication settings; listing an alias does not test whether it is reachable.
 
 ## Where execution and data live
 
@@ -56,9 +56,9 @@ Project web previews are rendered on the Windows computer. For an SSH project, a
 
 Removing a saved SSH project or bookmark does not delete the remote directory. Back up the remote `.autoloom` directory together with the rest of the remote project, and preserve the remote attachment store when its images matter. See [Sessions, backup, and recovery](sessions-backup-and-recovery.md).
 
-## Docked terminal
+## Terminal in the right sidebar
 
-Open the right sidebar to start or reconnect to interactive terminals for the active project. A local project opens a Windows shell on the Windows computer; an SSH project opens a shell on its selected remote Linux host. Multiple terminal tabs can stay open.
+Choose **Expand right sidebar** at the top right, then the terminal tab, to start or reconnect to interactive terminals for the active project. A local project opens a Windows shell on the Windows computer; an SSH project opens a shell on its selected remote Linux host. Multiple terminal tabs can stay open.
 
 Collapsing the sidebar, switching to another sidebar tab, or refreshing the interface disconnects only the view and keeps the terminal process alive. Closing a terminal tab ends that process. Closing the project Host or Session ends all terminals it owns.
 

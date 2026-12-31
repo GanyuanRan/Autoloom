@@ -16,13 +16,13 @@ Before changing files, close Autoloom and copy `%USERPROFILE%\.autoloom`. Do not
 
 ## No model can be selected
 
-Open **Settings → Models**, confirm that at least one provider has been saved, and select a default model. If a Session used a provider that was later removed, choose another model for that Session. See [Model providers](model-providers.md).
+Open **Settings → AI services**, confirm that at least one provider has been saved, and select a default model. If a Session used a provider that was later removed, choose another model for that Session. See [Model providers](model-providers.md).
 
 For authentication, quota, endpoint, or image errors, preserve the provider's error code but remove secrets before sharing it.
 
 ## A command is denied
 
-Check the Session's permission preset. **Read only** blocks file modification, while **Workspace write** confines modifications to the selected project and protects `.autoloom`. If a broader operation is required, review the approval request rather than switching the whole Session to **Danger full access** by default.
+Check the Session's permission preset. **Read Only** blocks file modification, while **Workspace Write** confines modifications to the selected project and protects `.autoloom`. If a broader operation is required, review the approval request rather than switching the whole Session to **Full access** by default.
 
 If the message says the sandbox is unavailable, the platform could not enforce the selected policy and refused the command. Restarting with the same configuration will not turn that refusal into a confined run; fix the named sandbox requirement. See [Permissions and sandbox](permissions-and-sandbox.md).
 

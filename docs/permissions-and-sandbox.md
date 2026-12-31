@@ -6,21 +6,23 @@ Autoloom pins one permission preset to each Session. Changing the default affect
 
 | Preset | File effects | Approval policy |
 | --- | --- | --- |
-| **Read only** | Sandboxed operations cannot modify files in the standing mode. | Ask when an operation needs broader access. |
-| **Workspace write** | Sandboxed operations can modify files under the Session's selected project. This is the default. | Ask when an operation needs broader access. |
-| **Danger full access** | The file sandbox does not restrict modifications. | Do not ask for tool escalation. |
+| **Read Only** | Sandboxed operations cannot modify files in the standing mode. | Ask when an operation needs broader access. |
+| **Workspace Write** | Sandboxed operations can modify files under the Session's selected project. This is the default. | Ask when an operation needs broader access. |
+| **Full access** | The file sandbox does not restrict modifications. | Do not ask for tool escalation. |
+
+Change the current Session's preset at the bottom left of the message box. Change the default for new Sessions in **Settings → General → Permission**.
 
 The file sandbox governs file effects. It is not a general network firewall or a complete restriction on every process behavior. Read an approval request as a concrete change in authority for the stated operation, not as proof that the command or result is safe.
 
-## Workspace write
+## Workspace Write
 
-Workspace write uses the Session's fixed project directory as its writable root. Autoloom-owned `.autoloom` records remain protected from ordinary file and Shell tools even though they are inside the project. Some operating-system temporary locations may also be writable for tool execution.
+Workspace Write uses the Session's fixed project directory as its writable root. Autoloom-owned `.autoloom` records remain protected from ordinary file and Shell tools even though they are inside the project. Some operating-system temporary locations may also be writable for tool execution.
 
 On Windows, confined commands use a restricted-token and ACL runner. If the platform sandbox cannot enforce the requested policy, the command fails instead of silently running without confinement.
 
 ## Approval prompts
 
-Before approving, check:
+When **Waiting for approval** appears, choose **Allow once** or **Reject**. Before approving, check:
 
 1. The exact command or tool action.
 2. The paths and external systems it can affect.
@@ -31,6 +33,6 @@ An approval applies to the operation presented by the application. It does not v
 
 ## Choosing a preset
 
-Use **Read only** for investigation, review, or planning that should not modify the project. Use **Workspace write** for ordinary implementation in a backed-up project. Reserve **Danger full access** for work that truly needs files outside the project and whose commands you have reviewed; it removes the file-modification restriction and the normal escalation prompt.
+Use **Read Only** for investigation, review, or planning that should not modify the project. Use **Workspace Write** for ordinary implementation in a backed-up project. Reserve **Full access** for work that truly needs files outside the project and whose commands you have reviewed; it removes the file-modification restriction and the normal escalation prompt.
 
 SSH projects enforce their file policy on the remote Linux host. Restricted commands require a usable Linux sandbox backend, and Autoloom's protected project records require Bubblewrap. If the backend is unavailable, the remote command is refused. See [Local and SSH projects](local-and-ssh-projects.md).

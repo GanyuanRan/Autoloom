@@ -2,7 +2,15 @@
 
 English | [中文](README.zh-CN.md)
 
-Start with the path that matches what you need:
+## Tutorials for new users
+
+Read these three in order:
+
+1. [Your first task in 10 minutes](first-task.md): from connecting a model to checking the result, with screenshots.
+2. [How to ask](writing-requests.md): examples you can copy.
+3. [Approvals and governance explained](approvals-and-governance.md): what each dialog is and how to choose.
+
+## Reference
 
 - [Getting started](getting-started.md) — install, verify, configure a model, and run a first task.
 - [Model providers](model-providers.md) — API keys, subscription accounts, custom endpoints, costs, and common errors.

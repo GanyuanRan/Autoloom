@@ -2,6 +2,8 @@
 
 English | [中文](getting-started.zh-CN.md)
 
+> New here? After installing, the quickest start is [Your first task in 10 minutes](first-task.md).
+
 Autoloom currently ships as a Windows x64 Beta. Use it first on a project that is backed up or under version control.
 
 ## 1. Download and verify
@@ -18,7 +20,7 @@ Compare the result with the installer entry in `SHA256SUMS`. The current Beta in
 
 ## 2. Install and configure a model
 
-Run the installer and open Autoloom from its shortcut. Go to **Settings → Models**, add a provider or account, save its credential, and select a default model. The client is free; the provider you select controls model availability, billing, and its handling of request data.
+Run the installer and open Autoloom from its shortcut. Go to **Settings → AI services**, add a provider or sign in to a model subscription, then choose a **Default model**. The client is free; the provider you select controls model availability, billing, and its handling of request data.
 
 See [Model providers](model-providers.md) for API keys, subscription accounts, and custom endpoints.
 
@@ -26,13 +28,13 @@ See [Model providers](model-providers.md) for API keys, subscription accounts, a
 
 Choose **Add workspace** and select a local project directory. Start with a small task whose expected result you can check, such as a reproducible bug with a focused test command.
 
-Autoloom's default permission preset is **Workspace write**. It can change files inside the selected project, protects Autoloom-owned `.autoloom` records, and asks before a requested operation needs broader access. Review the path, command, and reason before approving. See [Permissions and sandbox](permissions-and-sandbox.md).
+Autoloom's default permission preset is **Workspace Write**. It can change files inside the selected project, protects Autoloom-owned `.autoloom` records, and asks before a requested operation needs broader access. Review the path, command, and reason before approving. See [Permissions and sandbox](permissions-and-sandbox.md).
 
 ## 4. Review the result
 
 Inspect the changed files, diff, command output, and checks that actually ran. A completed task or recorded Work result preserves what happened; it is not by itself proof that the change is correct.
 
-Reopen the same Session to continue interrupted work. Use the Session header's export action when you need a portable diagnostic copy, and inspect that ZIP before sharing because it can include project content and attachments.
+Reopen the same Session to continue interrupted work. Use **Session log** at the top right of the Session when you need a portable diagnostic copy, and inspect that ZIP before sharing because it can include project content and attachments.
 
 ## 5. Keep a recoverable copy
 
