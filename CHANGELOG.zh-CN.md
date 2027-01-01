@@ -7,6 +7,7 @@ GitHub Releases 是版本变更、下载文件、兼容性说明和验证范围�
 
 ## 已发布版本
 
+- [Autoloom 0.1.9](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.9) — 2027-01-01 — 稳定版
 - [Autoloom 0.1.8 macOS 实验版 Beta 1（未经真机验收） / macOS Experimental Beta 1 (not accepted on a real Mac)](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.8-macos-beta.1) — 2026-12-28 — 预发布
 - [Autoloom 0.1.8](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.8) — 2026-12-28 — 稳定版
 - [Autoloom 0.1.7 macOS 实验版 Beta 1（未经真机验收） / macOS Experimental Beta 1 (not accepted on a real Mac)](https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.7-macos-beta.1) — 2026-12-22 — 预发布
